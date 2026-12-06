@@ -1,0 +1,7451 @@
+{
+  "blocks": [
+    {
+      "name": "PRE",
+      "id": 1,
+      "color": "#FF7B7B",
+      "default_params": [
+        "Param 1",
+        "Param 2",
+        "Level"
+      ],
+      "types": [
+        {
+          "name": "COMP",
+          "code": 0,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Sustain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "COMP4",
+          "code": 1,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Sustain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Attack",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Clip",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 10,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Boost",
+          "code": 26,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 1,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "14 Boost",
+          "code": 14,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "AC Sim",
+          "code": 16777217,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Body",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Top",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Mode",
+              "kind": "combo",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "STD",
+                  "value": 0
+                },
+                {
+                  "label": "Jumbo",
+                  "value": 1
+                },
+                {
+                  "label": "ENH",
+                  "value": 2
+                },
+                {
+                  "label": "Piezo",
+                  "value": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "T-Wah",
+          "code": 16777231,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Sens",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Range",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Q",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Mode",
+              "kind": "combo",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "Guitar",
+                  "value": 0
+                },
+                {
+                  "label": "Bass",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "A-WAH",
+          "code": 16777237,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Low",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Q",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 70,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "High",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "V-Wah",
+          "code": 83886081,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Range",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Q",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "C-Wah",
+          "code": 83886088,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Range",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Q",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "OCTA",
+          "code": 16777249,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "L-Oct",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "H-Oct",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Dry",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Pitch",
+          "code": 16777251,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "H-Pitch",
+              "kind": "knob",
+              "min": 0,
+              "max": 24,
+              "default": 12,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "L-Pitch",
+              "kind": "knob",
+              "min": 0,
+              "max": -24,
+              "default": -12,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Dry",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "H-Vol",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "L-Vol",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "P-Bend",
+          "code": 16777252,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "H-Pitch",
+              "kind": "knob",
+              "min": 0,
+              "max": 12,
+              "default": 12,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "L-Pitch",
+              "kind": "knob",
+              "min": 0,
+              "max": -12,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Wet",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Dry",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Range",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Hammy",
+          "code": 16777289,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Range",
+              "kind": "combo",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 2,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "-2 Oct",
+                  "value": 0
+                },
+                {
+                  "label": "-1 Oct",
+                  "value": 1
+                },
+                {
+                  "label": "+1 Oct",
+                  "value": 2
+                },
+                {
+                  "label": "+2 Oct",
+                  "value": 3
+                },
+                {
+                  "label": "+/-1 Oct",
+                  "value": 4
+                },
+                {
+                  "label": "+/-2 Oct",
+                  "value": 5
+                }
+              ]
+            },
+            {
+              "name": "Harmony",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 99,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Position",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Saturate",
+          "code": 16777267,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "H-Cut",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Step Filter",
+          "code": 16777241,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Step 1",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 10,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Step 2",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Step 3",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 55,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Step 4",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 85,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ring Mod",
+          "code": 16777263,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Freq",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Fine",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DST",
+      "id": 2,
+      "color": "#FFB07C",
+      "default_params": [
+        "Drive",
+        "Tone",
+        "Level"
+      ],
+      "types": [
+        {
+          "name": "Penesas",
+          "code": 50331668,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Scream OD",
+          "code": 50331656,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Fat",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Air",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 1,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Tube Clipper",
+          "code": 50331659,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "TaiChi OD",
+          "code": 50331664,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Voice",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Plustortion",
+          "code": 50331689,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Chief",
+          "code": 50331693,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Green OD",
+          "code": 50331648,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 70,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Yellow OD",
+          "code": 50331650,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Super OD",
+          "code": 50331654,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Blues OD",
+          "code": 50331657,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Lazaro",
+          "code": 50331682,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Sustain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Red Haze",
+          "code": 50331684,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Fuzz",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Darktale",
+          "code": 50331691,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Filter",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Flex OD",
+          "code": 50331711,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Mode",
+              "kind": "combo",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "Normal",
+                  "value": 0
+                },
+                {
+                  "label": "Scoop",
+                  "value": 1
+                },
+                {
+                  "label": "Edge",
+                  "value": 2
+                }
+              ]
+            },
+            {
+              "name": "Blend",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SM Dist",
+          "code": 50331690,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "La Charger",
+          "code": 50331696,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bass Dist",
+          "code": 50331712,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Blend",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Boost",
+          "code": 26,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "14 Boost",
+          "code": 14,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AMP",
+      "id": 3,
+      "color": "#FFD93D",
+      "default_params": [
+        "Volume",
+        "Tone",
+        "Balance"
+      ],
+      "types": [
+        {
+          "name": "Tweedy",
+          "code": 117440513,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bellman 59N",
+          "code": 117440515,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Dark Twin",
+          "code": 117440516,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 1,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "L-Star CL",
+          "code": 117440537,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 40,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Foxy 30N",
+          "code": 117440529,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Cut",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "BogSV CL",
+          "code": 117440538,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 1,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "J-120 CL",
+          "code": 117440532,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Match CL",
+          "code": 117440533,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Z38 CL",
+          "code": 117440539,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Cut",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Knights CL",
+          "code": 117440543,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bad-KT CL",
+          "code": 117440546,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK 45",
+          "code": 117440554,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK 50JP",
+          "code": 117440559,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL 1",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL 2",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK 800",
+          "code": 117440565,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Flagman",
+          "code": 117440576,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Z38 OD",
+          "code": 117440585,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Cut",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "BogSV OD",
+          "code": 117440573,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bellman 59B",
+          "code": 117440548,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Foxy 30TB",
+          "code": 117440551,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Cut",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Char",
+              "kind": "combo",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "Cool",
+                  "value": 0
+                },
+                {
+                  "label": "Hot",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "SUPDual OD",
+          "code": 117440552,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL 1",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone 1",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL 2",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone 2",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Output",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Match OD",
+          "code": 117440584,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Solo100 OD",
+          "code": 117440583,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "L-Star OD",
+          "code": 117440586,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bad-KT OD",
+          "code": 117440587,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Edge",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess2C+ 1",
+          "code": 117440569,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess2C+ 2",
+          "code": 117440570,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Knights OD",
+          "code": 117440636,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Dizz VH",
+          "code": 117440613,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Eagle 120",
+          "code": 117440607,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "EV 51",
+          "code": 117440602,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Solo100 LD",
+          "code": 117440601,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess4 LD",
+          "code": 117440597,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess DualV",
+          "code": 117440616,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Power LD",
+          "code": 117440611,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Flagman+",
+          "code": 117440605,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Juice R100",
+          "code": 117440595,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess DualM",
+          "code": 117440617,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bog BlueV",
+          "code": 117440621,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bog RedM",
+          "code": 117440622,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK 900",
+          "code": 117440590,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PRES",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Classic Bass",
+          "code": 117440627,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "MRange",
+              "kind": "combo",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 1,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "220Hz",
+                  "value": 0
+                },
+                {
+                  "label": "450Hz",
+                  "value": 1
+                },
+                {
+                  "label": "800Hz",
+                  "value": 2
+                },
+                {
+                  "label": "1.6kHz",
+                  "value": 3
+                },
+                {
+                  "label": "3kHz",
+                  "value": 4
+                }
+              ]
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bass Pre",
+          "code": 134217846,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bright",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mini Bass",
+          "code": 134217845,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Foxy Bass",
+          "code": 117440629,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess Bass",
+          "code": 117440631,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Master",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "AC Pre",
+          "code": 134217850,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "EQ Freq",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "EQ Q",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "EQ Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SnapTone 1",
+          "code": 251658240,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SnapTone 2",
+          "code": 251658241,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SnapTone 3",
+          "code": 251658242,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SnapTone 4",
+          "code": 251658243,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SnapTone 5",
+          "code": 251658244,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Gain",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Bass",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Middle",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Treble",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "NR",
+      "id": 4,
+      "color": "#6BCB77",
+      "default_params": [
+        "Threshold"
+      ],
+      "types": [
+        {
+          "name": "Gate 1",
+          "code": 27,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Thre",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Gate 2",
+          "code": 29,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Thre",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Attack",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 25,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rel",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 60,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAB",
+      "id": 5,
+      "color": "#4DD0A1",
+      "default_params": [
+        "Low",
+        "High"
+      ],
+      "types": [
+        {
+          "name": "TWD 2x12",
+          "code": 167772187,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "DarkTW 2x12",
+          "code": 167772178,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "L-Star 2x12",
+          "code": 167772185,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "2Rick 2x12",
+          "code": 167772188,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "J-120 2x12",
+          "code": 167772177,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK-GN 2x12",
+          "code": 167772179,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Free 2x12",
+          "code": 167772186,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK-75 4x12",
+          "code": 167772208,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK-GN 4x12",
+          "code": 167772194,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK-LD 4x12",
+          "code": 167772191,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK-DK 4x12",
+          "code": 167772203,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "UK-MD 4x12",
+          "code": 167772193,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Pogner 4x12",
+          "code": 167772199,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Dizz 4x12",
+          "code": 167772206,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Eagle 4x12",
+          "code": 167772198,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "EV51 4x12",
+          "code": 167772192,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Solo 4x12",
+          "code": 167772200,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "US 4x12",
+          "code": 167772209,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess-D 4x12",
+          "code": 167772196,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "U-ban 4x12",
+          "code": 167772204,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Juice 4x12",
+          "code": 167772201,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "H-Way 4x12",
+          "code": 167772202,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "BogSV 1x12",
+          "code": 167772166,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Dark 1x12",
+          "code": 167772164,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Regular 1x12",
+          "code": 167772173,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bad-KT 1x12",
+          "code": 167772167,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Foxy 1x12",
+          "code": 167772168,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Studio 1x12",
+          "code": 167772172,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "SUP 1x6",
+          "code": 167772160,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "TWD 1x8",
+          "code": 167772161,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "TWD-P 1x10",
+          "code": 167772162,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Bellman 4x10",
+          "code": 167772190,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "MessBass 2x10",
+          "code": 167772213,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Max 4x10",
+          "code": 167772217,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Ameg 4x10",
+          "code": 167772216,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Ameg 8x10",
+          "code": 167772219,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "D",
+          "code": 167772220,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "OM",
+          "code": 167772222,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Jumbo",
+          "code": 167772223,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "GA",
+          "code": 167772225,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Volume",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "EQ",
+      "id": 6,
+      "color": "#61AFEF",
+      "default_params": [
+        "Low",
+        "Mid",
+        "High"
+      ],
+      "types": [
+        {
+          "name": "EQ 1",
+          "code": 16777269,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "125Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "400Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "800Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "1.6kHz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "4kHz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "EQ 2",
+          "code": 16777274,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "50Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "120Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "400Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "800Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "2kHz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Mess EQ",
+          "code": 16777276,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "80Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "240Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "750Hz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "2.2kHz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "6.6kHz",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MOD",
+      "id": 7,
+      "color": "#C678DD",
+      "default_params": [
+        "Rate",
+        "Depth",
+        "Level"
+      ],
+      "types": [
+        {
+          "name": "A-Chorus",
+          "code": 67108864,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "G-Chorus",
+          "code": 67108865,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "B-Chorus",
+          "code": 67108872,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Level",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Detune",
+          "code": 16777257,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Detune",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": -25,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Wet",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Dry",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        },
+        {
+          "name": "Flanger",
+          "code": 67108881,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "PreDly",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vibrato",
+          "code": 67108885,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Phaser",
+          "code": 67108889,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vibe",
+          "code": 67108895,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Opto Trem",
+          "code": 67108897,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Sine Trem",
+          "code": 67108902,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Triangle Trem",
+          "code": 67108903,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Bias Trem",
+          "code": 67108904,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Rate",
+              "kind": "knob",
+              "min": 0.1,
+              "max": 10,
+              "default": 0.5,
+              "step": 0.1,
+              "options": []
+            },
+            {
+              "name": "VOL",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Bias",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DLY",
+      "id": 8,
+      "color": "#FF79C6",
+      "default_params": [
+        "Time",
+        "Feedback",
+        "Mix"
+      ],
+      "types": [
+        {
+          "name": "Sweet",
+          "code": 184549389,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "P-Echo",
+          "code": 184549376,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "M-Echo",
+          "code": 184549378,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "T-Echo",
+          "code": 184549387,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "999 Echo",
+          "code": 184549394,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Rev Echo",
+          "code": 184549395,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Slapbk",
+          "code": 184549381,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 300,
+              "default": 150,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vin-Rack",
+          "code": 184549396,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Mod",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Swp Echo",
+          "code": 184549382,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Fdbk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "S-Depth",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "S-Rate",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "S-Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "T-Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ping Pong",
+          "code": 184549380,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "M-Echo2",
+          "code": 184549388,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "FdBk",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Sync",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Dual Echo",
+          "code": 184549379,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix A",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "FdBk A",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time A",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 500,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Mix B",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 20,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "FdBk B",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Time B",
+              "kind": "knob",
+              "min": 20,
+              "max": 4000,
+              "default": 400,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Sync A",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Sync B",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "RVB",
+      "id": 9,
+      "color": "#56CCF2",
+      "default_params": [
+        "Pre-Delay",
+        "Decay",
+        "Mix"
+      ],
+      "types": [
+        {
+          "name": "Room",
+          "code": 201326592,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PreDly",
+              "kind": "knob",
+              "min": 0,
+              "max": 100,
+              "default": 50,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Hall",
+          "code": 201326593,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PreDly",
+              "kind": "knob",
+              "min": 0,
+              "max": 100,
+              "default": 50,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Church",
+          "code": 201326594,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PreDly",
+              "kind": "knob",
+              "min": 0,
+              "max": 100,
+              "default": 50,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Plate",
+          "code": 201326595,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "H-Damp",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spring",
+          "code": 201326596,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Tone",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "N-Star",
+          "code": 201326598,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Deep Sea",
+          "code": 201326599,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mod Verb",
+          "code": 201326600,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PreDly",
+              "kind": "knob",
+              "min": 0,
+              "max": 100,
+              "default": 50,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Lo End",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Hi End",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Clear Sky",
+          "code": 201326597,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 30,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Shimmer",
+          "code": 201326601,
+          "has_custom_controls": true,
+          "controls": [
+            {
+              "name": "Mix",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "PreDly",
+              "kind": "knob",
+              "min": 0,
+              "max": 100,
+              "default": 50,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Decay",
+              "kind": "knob",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 50,
+              "step": 1.0,
+              "options": []
+            },
+            {
+              "name": "Lo End",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Hi End",
+              "kind": "knob",
+              "min": -50,
+              "max": 50,
+              "default": 0,
+              "step": 1,
+              "options": []
+            },
+            {
+              "name": "Trail",
+              "kind": "switch",
+              "min": 0.0,
+              "max": 99.0,
+              "default": 0,
+              "step": 1.0,
+              "options": [
+                {
+                  "label": "On",
+                  "value": 1
+                },
+                {
+                  "label": "Off",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
